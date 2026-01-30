@@ -1,0 +1,13 @@
+[package]
+name = "xypsa-core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bytes = "1"
+lazy_static = "1.5.0"
+filetime = "0.2"
+openssl = "0.10"
+openssl-sys = "0.9"
+rand = "0.9"
+thiserror = "2.0"

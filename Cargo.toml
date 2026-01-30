@@ -1,0 +1,18 @@
+[workspace]
+members = ["xypsa-core", "xypsa-py"]
+
+[package]
+name = "xypsa_ondemand_fs_rust"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "main"
+path = "src/main.rs"
+
+[dependencies]
+xypsa-core = { path = "xypsa-core" }
+
+[profile.release]
+opt-level = 3
+lto = true

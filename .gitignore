@@ -1,0 +1,5 @@
+/target
+*.xypsa
+/xypsa-core/test/test_folder
+!/xypsa-core/test/*.xypsa
+/xypsa-py/xypsa.pyi
